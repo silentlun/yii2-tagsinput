@@ -9,7 +9,7 @@ namespace silentlun\tagsinput;
 use Yii;
 use yii\web\AssetBundle;
 
-class DatePickerAsset extends AssetBundle
+class TagsInputAsset extends AssetBundle
 {
     public $sourcePath = __DIR__ . '/assets';
     

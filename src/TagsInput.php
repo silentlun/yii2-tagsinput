@@ -29,6 +29,7 @@ class TagsInput extends InputWidget
         }
         Html::addCssClass($this->options, 'form-control');
         $this->options['data-role'] = 'tagsinput';
+        $this->registerClientScript();
     }
     
     /**
@@ -42,6 +43,15 @@ class TagsInput extends InputWidget
         : Html::textInput($this->name, $this->value, $this->options);
 
         echo $input;
+    }
+    
+    /**
+     * Registers required script for the plugin to work as TagsInput
+     */
+    public function registerClientScript()
+    {
+        $view = $this->getView();
+        TagsInputAsset::register($view);
     }
 
 }
